@@ -1,5 +1,5 @@
 {
-  "name": "@cyberlinksec/glm-mcp-server",
+  "name": "@iflow-mcp/glm-mcp-server",
   "version": "1.0.0",
   "description": "Enterprise MCP server bridging Claude 4.5 Sonnet with GLM-4.6 for advanced software architecture consulting",
   "type": "module",
